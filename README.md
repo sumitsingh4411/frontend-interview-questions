@@ -119,6 +119,8 @@ Core language + tricky output & coding rounds.
 
 → [Output questions](03-javascript/output-based-questions.md) · [Polyfills](03-javascript/promise-polyfills-and-throttle-debounce.md)
 
+▶ Practise with tests: [Promise.all](https://uiround.com/questions/implement-promise-all-from-scratch?utm_source=github&utm_medium=handbook&utm_campaign=readme-start) · [debounce](https://uiround.com/questions/implement-debounce-with-cancel-and-flush?utm_source=github&utm_medium=handbook&utm_campaign=readme-start) · [throttle](https://uiround.com/questions/implement-throttle-with-leading-and-trailing-options?utm_source=github&utm_medium=handbook&utm_campaign=readme-start)
+
 </td>
 </tr>
 <tr>
@@ -129,6 +131,8 @@ Core language + tricky output & coding rounds.
 The DSA slice frontend interviews actually test.
 
 → [Flatten](21-dsa-for-frontend/) · [LRU cache](21-dsa-for-frontend/) · [DOM traversal](21-dsa-for-frontend/)
+
+▶ Practise with tests: [flatten an array](https://uiround.com/questions/implement-a-function-to-flatten-a-nested-array?utm_source=github&utm_medium=handbook&utm_campaign=readme-start) · [LRU cache](https://uiround.com/questions/implement-an-lru-cache?utm_source=github&utm_medium=handbook&utm_campaign=readme-start)
 
 </td>
 <td valign="top">
@@ -203,31 +207,31 @@ Fast answers to the most-searched questions.
 
 ## ⭐ Flagship worked solutions
 
-These are **fully-solved**, end-to-end — the gold standard for how to answer in an interview. Use them as templates.
+These are **fully-solved**, end-to-end — the gold standard for how to answer in an interview. Use them as templates. Each one links to the same problem on [UIRound](https://uiround.com/?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship), where you write the code in the browser and run it against tests (system design: a timed practice round with a self-check).
 
 ### 🏗️ Frontend System Design
-- [Design a News Feed / Infinite Scroll](15-system-design/design-news-feed.md) 🔴
-- [Design Autocomplete / Typeahead](15-system-design/design-autocomplete.md) 🟡
-- [Design a Chat App (WhatsApp Web)](15-system-design/design-chat-whatsapp-web.md) 🔴
-- [Design Google Docs (collaborative editing)](15-system-design/design-google-docs.md) 🔴
-- [Design an Image Carousel at scale](15-system-design/design-image-carousel.md) 🟡
-- [Design a Notification System](15-system-design/design-notification-system.md) 🔴
-- [Design a Video Player](15-system-design/design-video-player.md) 🔴
+- [Design a News Feed / Infinite Scroll](15-system-design/design-news-feed.md) 🔴 · [practise it as a timed round ↗](https://uiround.com/questions/design-a-news-feed-with-infinite-scroll?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Design Autocomplete / Typeahead](15-system-design/design-autocomplete.md) 🟡 · [practise it as a timed round ↗](https://uiround.com/questions/design-an-autocomplete-system-serving-millions-of-users?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Design a Chat App (WhatsApp Web)](15-system-design/design-chat-whatsapp-web.md) 🔴 · [practise it as a timed round ↗](https://uiround.com/questions/design-whatsapp-web-real-time-messaging-ordering-offline?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Design Google Docs (collaborative editing)](15-system-design/design-google-docs.md) 🔴 · [practise it as a timed round ↗](https://uiround.com/questions/design-google-docs-collaborative-editing-with-crdt-or-ot?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Design an Image Carousel at scale](15-system-design/design-image-carousel.md) 🟡 · [practise it as a timed round ↗](https://uiround.com/questions/design-an-image-carousel-component-for-a-design-system?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Design a Notification System](15-system-design/design-notification-system.md) 🔴 · [practise it as a timed round ↗](https://uiround.com/questions/design-a-notification-system-in-app-and-push-with-badge-counts-synced-across-tabs-and-devices?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Design a Video Player](15-system-design/design-video-player.md) 🔴 · [practise it as a timed round ↗](https://uiround.com/questions/design-youtube-frontend-video-playback-adaptive-streaming?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
 
 ### 🧩 Machine Coding
-- [Build an Autocomplete component](16-machine-coding/autocomplete-component.md) 🟡
-- [Build Nested Comments (tree)](16-machine-coding/nested-comments.md) 🟡
-- [Build a Kanban board (drag & drop)](16-machine-coding/kanban-drag-and-drop.md) 🔴
-- [Build a Star Rating widget](16-machine-coding/star-rating.md) 🟢
-- [Build a Data Grid (sortable, virtualized)](16-machine-coding/data-grid.md) 🔴
-- [Build an Accessible Modal / Dialog](16-machine-coding/modal-dialog.md) 🟡
-- [Build a Command Palette (⌘K)](16-machine-coding/command-palette.md) 🔴
+- [Build an Autocomplete component](16-machine-coding/autocomplete-component.md) 🟡 · [practise it with tests ↗](https://uiround.com/questions/build-a-typeahead-autocomplete-with-caching-and-keyboard?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Build Nested Comments (tree)](16-machine-coding/nested-comments.md) 🟡 · [practise it with tests ↗](https://uiround.com/questions/build-a-nested-comments-component-with-threaded-replies?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Build a Kanban board (drag & drop)](16-machine-coding/kanban-drag-and-drop.md) 🔴 · [practise it with tests ↗](https://uiround.com/questions/build-a-drag-and-drop-kanban-board?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Build a Star Rating widget](16-machine-coding/star-rating.md) 🟢 · [practise it with tests ↗](https://uiround.com/questions/build-an-accessible-star-rating-widget-with-keyboard-support-and-a-read-only-mode?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Build a Data Grid (sortable, virtualized)](16-machine-coding/data-grid.md) 🔴 · [practise it with tests ↗](https://uiround.com/questions/build-a-sortable-and-filterable-data-table?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Build an Accessible Modal / Dialog](16-machine-coding/modal-dialog.md) 🟡 · [practise it with tests ↗](https://uiround.com/questions/build-a-reusable-react-modal-using-portals?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Build a Command Palette (⌘K)](16-machine-coding/command-palette.md) 🔴 · [practise it with tests ↗](https://uiround.com/questions/build-a-command-palette-with-fuzzy-search-ranking-and-keyboard-navigation?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
 
 ### 🔬 Deep Dives
-- [JS: Promise polyfills + debounce/throttle](03-javascript/promise-polyfills-and-throttle-debounce.md) 🟡
-- [JS: Output-based questions (with answers)](03-javascript/output-based-questions.md) 🟡
-- [React: Build a Virtualized List](06-react/build-a-virtualized-list.md) 🔴
-- [Patterns: Event Bus / Observer](18-design-patterns/observer-event-bus.md) 🟡
+- [JS: Promise polyfills + debounce/throttle](03-javascript/promise-polyfills-and-throttle-debounce.md) 🟡 · [practise it with tests ↗](https://uiround.com/questions/implement-promise-all-from-scratch?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [JS: Output-based questions (with answers)](03-javascript/output-based-questions.md) 🟡 · [practise it with tests ↗](https://uiround.com/questions/predict-the-event-loop-order-of-settimeout-promises-queuemicrotask-and-await?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [React: Build a Virtualized List](06-react/build-a-virtualized-list.md) 🔴 · [practise it with tests ↗](https://uiround.com/questions/implement-a-virtualized-list-rendering-100-000-items?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
+- [Patterns: Event Bus / Observer](18-design-patterns/observer-event-bus.md) 🟡 · [practise it with tests ↗](https://uiround.com/questions/implement-an-eventemitter-with-on-off-emit-and-once?utm_source=github&utm_medium=handbook&utm_campaign=readme-flagship)
 - [DSA for Frontend](21-dsa-for-frontend/) 🟡
 
 ---
